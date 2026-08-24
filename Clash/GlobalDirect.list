@@ -1,4 +1,4 @@
-# Ubuntu
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,pgp.com
 DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,static.rust-lang.org
