@@ -1,5 +1,9 @@
+# 使用代理无法访问
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,pgp.com
+IP-CIDR,47.86.50.8/32,no-resolve
+
+# 国内访问也很快
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,static.rust-lang.org
 DOMAIN-SUFFIX,crates.io
