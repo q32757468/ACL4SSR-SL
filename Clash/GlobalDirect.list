@@ -7,3 +7,6 @@ IP-CIDR,47.86.50.8/32,no-resolve
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,static.rust-lang.org
 DOMAIN-SUFFIX,crates.io
+
+# fake-ip 模式下，通过域名访问此类 udp 还是可能走到核心
+DOMAIN,rs-ny.rustdesk.com
