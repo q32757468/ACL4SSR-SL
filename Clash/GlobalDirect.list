@@ -10,3 +10,6 @@ DOMAIN-SUFFIX,crates.io
 
 # fake-ip 模式下，通过域名访问此类 udp 还是可能走到核心
 DOMAIN-SUFFIX,rustdesk.com
+
+# 其实就是国内服务器
+DOMAIN,api.day.app
